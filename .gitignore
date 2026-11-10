@@ -1,2 +1,5 @@
 # Build artefacts from the C++ prototype
 path_gradient
+
+# Claude Code personal settings: may hold API keys and tokens, never commit
+**/.claude/settings.local.json
